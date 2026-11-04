@@ -3449,4 +3449,87 @@
             <translation>{seconds} 秒后失败</translation>
         </message>
     </context>
+<context>
+    <name>CompactTaskPanel</name>
+    <message>
+        <source>Task monitor</source>
+        <translation>任务概览</translation>
+    </message>
+    <message>
+        <source>No running task</source>
+        <translation>暂无运行任务</translation>
+    </message>
+    <message>
+        <source>Start task</source>
+        <translation>启动任务</translation>
+    </message>
+    <message>
+        <source>Stop task</source>
+        <translation>停止任务</translation>
+    </message>
+    <message>
+        <source>Pause task</source>
+        <translation>暂停任务</translation>
+    </message>
+    <message>
+        <source>Resume task</source>
+        <translation>继续任务</translation>
+    </message>
+    <message>
+        <source>Keep task monitor visible</source>
+        <translation>常驻任务浮窗</translation>
+    </message>
+    <message>
+        <source>Return to main window</source>
+        <translation>返回主面板</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>待命</translation>
+    </message>
+    <message>
+        <source>Elapsed</source>
+        <translation>已用时</translation>
+    </message>
+    <message>
+        <source>Latest event</source>
+        <translation>最新事件</translation>
+    </message>
+    <message>
+        <source>Waiting for task events</source>
+        <translation>等待任务事件</translation>
+    </message>
+    <message>
+        <source>Waiting for task progress</source>
+        <translation>等待任务进度</translation>
+    </message>
+    <message>
+        <source>Task started</source>
+        <translation>任务已开始</translation>
+    </message>
+    <message>
+        <source>Task completed</source>
+        <translation>任务已完成</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>运行中</translation>
+    </message>
+    <message>
+        <source>Paused</source>
+        <translation>已暂停</translation>
+    </message>
+    <message>
+        <source>Completed</source>
+        <translation>已完成</translation>
+    </message>
+    <message>
+        <source>Stopped</source>
+        <translation>已停止</translation>
+    </message>
+    <message>
+        <source>Failed</source>
+        <translation>执行出错</translation>
+    </message>
+</context>
 </TS>

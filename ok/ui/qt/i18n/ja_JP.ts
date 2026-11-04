@@ -3443,4 +3443,87 @@
             <translation>{seconds} 秒後に失敗しました</translation>
         </message>
     </context>
+<context>
+    <name>CompactTaskPanel</name>
+    <message>
+        <source>Task monitor</source>
+        <translation>タスクモニター</translation>
+    </message>
+    <message>
+        <source>No running task</source>
+        <translation>実行中のタスクなし</translation>
+    </message>
+    <message>
+        <source>Start task</source>
+        <translation>タスクを開始</translation>
+    </message>
+    <message>
+        <source>Stop task</source>
+        <translation>タスクを停止</translation>
+    </message>
+    <message>
+        <source>Pause task</source>
+        <translation>タスクを一時停止</translation>
+    </message>
+    <message>
+        <source>Resume task</source>
+        <translation>タスクを再開</translation>
+    </message>
+    <message>
+        <source>Keep task monitor visible</source>
+        <translation>タスクモニターを常に表示</translation>
+    </message>
+    <message>
+        <source>Return to main window</source>
+        <translation>メイン画面に戻る</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>待機中</translation>
+    </message>
+    <message>
+        <source>Elapsed</source>
+        <translation>経過時間</translation>
+    </message>
+    <message>
+        <source>Latest event</source>
+        <translation>最新のイベント</translation>
+    </message>
+    <message>
+        <source>Waiting for task events</source>
+        <translation>タスクイベントを待機中</translation>
+    </message>
+    <message>
+        <source>Waiting for task progress</source>
+        <translation>タスクの進捗を待機中</translation>
+    </message>
+    <message>
+        <source>Task started</source>
+        <translation>タスクを開始しました</translation>
+    </message>
+    <message>
+        <source>Task completed</source>
+        <translation>タスクが完了しました</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>実行中</translation>
+    </message>
+    <message>
+        <source>Paused</source>
+        <translation>一時停止中</translation>
+    </message>
+    <message>
+        <source>Completed</source>
+        <translation>完了</translation>
+    </message>
+    <message>
+        <source>Stopped</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Failed</source>
+        <translation>失敗</translation>
+    </message>
+</context>
 </TS>

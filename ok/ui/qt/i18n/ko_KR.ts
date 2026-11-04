@@ -3452,4 +3452,87 @@
             <translation>{seconds}초 후 실패</translation>
         </message>
     </context>
+<context>
+    <name>CompactTaskPanel</name>
+    <message>
+        <source>Task monitor</source>
+        <translation>작업 모니터</translation>
+    </message>
+    <message>
+        <source>No running task</source>
+        <translation>실행 중인 작업 없음</translation>
+    </message>
+    <message>
+        <source>Start task</source>
+        <translation>작업 시작</translation>
+    </message>
+    <message>
+        <source>Stop task</source>
+        <translation>작업 중지</translation>
+    </message>
+    <message>
+        <source>Pause task</source>
+        <translation>작업 일시 정지</translation>
+    </message>
+    <message>
+        <source>Resume task</source>
+        <translation>작업 재개</translation>
+    </message>
+    <message>
+        <source>Keep task monitor visible</source>
+        <translation>작업 모니터 항상 표시</translation>
+    </message>
+    <message>
+        <source>Return to main window</source>
+        <translation>메인 창으로 돌아가기</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>대기 중</translation>
+    </message>
+    <message>
+        <source>Elapsed</source>
+        <translation>경과 시간</translation>
+    </message>
+    <message>
+        <source>Latest event</source>
+        <translation>최근 이벤트</translation>
+    </message>
+    <message>
+        <source>Waiting for task events</source>
+        <translation>작업 이벤트 대기 중</translation>
+    </message>
+    <message>
+        <source>Waiting for task progress</source>
+        <translation>작업 진행 상황 대기 중</translation>
+    </message>
+    <message>
+        <source>Task started</source>
+        <translation>작업 시작됨</translation>
+    </message>
+    <message>
+        <source>Task completed</source>
+        <translation>작업 완료됨</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>실행 중</translation>
+    </message>
+    <message>
+        <source>Paused</source>
+        <translation>일시 정지됨</translation>
+    </message>
+    <message>
+        <source>Completed</source>
+        <translation>완료됨</translation>
+    </message>
+    <message>
+        <source>Stopped</source>
+        <translation>중지됨</translation>
+    </message>
+    <message>
+        <source>Failed</source>
+        <translation>실패</translation>
+    </message>
+</context>
 </TS>

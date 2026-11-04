@@ -3451,4 +3451,87 @@
             <translation>Error tras {seconds} s</translation>
         </message>
     </context>
+<context>
+    <name>CompactTaskPanel</name>
+    <message>
+        <source>Task monitor</source>
+        <translation>Monitor de tareas</translation>
+    </message>
+    <message>
+        <source>No running task</source>
+        <translation>Ninguna tarea en curso</translation>
+    </message>
+    <message>
+        <source>Start task</source>
+        <translation>Iniciar tarea</translation>
+    </message>
+    <message>
+        <source>Stop task</source>
+        <translation>Detener tarea</translation>
+    </message>
+    <message>
+        <source>Pause task</source>
+        <translation>Pausar tarea</translation>
+    </message>
+    <message>
+        <source>Resume task</source>
+        <translation>Reanudar tarea</translation>
+    </message>
+    <message>
+        <source>Keep task monitor visible</source>
+        <translation>Mantener visible el monitor</translation>
+    </message>
+    <message>
+        <source>Return to main window</source>
+        <translation>Volver a la ventana principal</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>En espera</translation>
+    </message>
+    <message>
+        <source>Elapsed</source>
+        <translation>Tiempo</translation>
+    </message>
+    <message>
+        <source>Latest event</source>
+        <translation>Último evento</translation>
+    </message>
+    <message>
+        <source>Waiting for task events</source>
+        <translation>Esperando eventos de la tarea</translation>
+    </message>
+    <message>
+        <source>Waiting for task progress</source>
+        <translation>Esperando el progreso de la tarea</translation>
+    </message>
+    <message>
+        <source>Task started</source>
+        <translation>Tarea iniciada</translation>
+    </message>
+    <message>
+        <source>Task completed</source>
+        <translation>Tarea completada</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>En ejecución</translation>
+    </message>
+    <message>
+        <source>Paused</source>
+        <translation>En pausa</translation>
+    </message>
+    <message>
+        <source>Completed</source>
+        <translation>Completada</translation>
+    </message>
+    <message>
+        <source>Stopped</source>
+        <translation>Detenida</translation>
+    </message>
+    <message>
+        <source>Failed</source>
+        <translation>Error</translation>
+    </message>
+</context>
 </TS>

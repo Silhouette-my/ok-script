@@ -97,7 +97,8 @@ class MainWindow(FluentWindow):
         self.handler = handler
         self.ok_config = ok_config
         self.basic_global_config = global_config.get_config(basic_options)
-        self.main_window_config = Config('main_window', {'last_version': 'v0.0.0'})
+        self.main_window_config = Config('main_window', {
+            'last_version': 'v0.0.0', 'compact_panel_persistent': False})
         self.exit_event = exit_event
         from ok.ui.qt.start.StartTab import StartTab
         self.start_tab = StartTab(config, exit_event)
@@ -290,6 +291,10 @@ class MainWindow(FluentWindow):
         communicate.config_validation.connect(self.config_validation)
         communicate.starting_emulator.connect(self.starting_emulator)
         communicate.global_config.connect(self.goto_global_config)
+
+        from ok.ui.qt.widget.CompactTaskPanel import CompactTaskPanel
+        self.compact_task_panel = CompactTaskPanel(self)
+        menu.insertAction(exit_action, self.compact_task_panel.persistent_action)
 
         logger.info('main window __init__ done')
 

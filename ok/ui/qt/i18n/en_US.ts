@@ -3453,4 +3453,87 @@
             <translation>Failed after {seconds}s</translation>
         </message>
     </context>
+<context>
+    <name>CompactTaskPanel</name>
+    <message>
+        <source>Task monitor</source>
+        <translation>Task monitor</translation>
+    </message>
+    <message>
+        <source>No running task</source>
+        <translation>No running task</translation>
+    </message>
+    <message>
+        <source>Start task</source>
+        <translation>Start task</translation>
+    </message>
+    <message>
+        <source>Stop task</source>
+        <translation>Stop task</translation>
+    </message>
+    <message>
+        <source>Pause task</source>
+        <translation>Pause task</translation>
+    </message>
+    <message>
+        <source>Resume task</source>
+        <translation>Resume task</translation>
+    </message>
+    <message>
+        <source>Keep task monitor visible</source>
+        <translation>Keep task monitor visible</translation>
+    </message>
+    <message>
+        <source>Return to main window</source>
+        <translation>Return to main window</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Idle</translation>
+    </message>
+    <message>
+        <source>Elapsed</source>
+        <translation>Elapsed</translation>
+    </message>
+    <message>
+        <source>Latest event</source>
+        <translation>Latest event</translation>
+    </message>
+    <message>
+        <source>Waiting for task events</source>
+        <translation>Waiting for task events</translation>
+    </message>
+    <message>
+        <source>Waiting for task progress</source>
+        <translation>Waiting for task progress</translation>
+    </message>
+    <message>
+        <source>Task started</source>
+        <translation>Task started</translation>
+    </message>
+    <message>
+        <source>Task completed</source>
+        <translation>Task completed</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>Running</translation>
+    </message>
+    <message>
+        <source>Paused</source>
+        <translation>Paused</translation>
+    </message>
+    <message>
+        <source>Completed</source>
+        <translation>Completed</translation>
+    </message>
+    <message>
+        <source>Stopped</source>
+        <translation>Stopped</translation>
+    </message>
+    <message>
+        <source>Failed</source>
+        <translation>Failed</translation>
+    </message>
+</context>
 </TS>
